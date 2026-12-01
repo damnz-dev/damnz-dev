@@ -11,7 +11,9 @@
   </defs>
   <rect x="0.75" y="0.75" width="154.5" height="36.5" rx="7" fill="url(#bgCard)" stroke="url(#brCard)" stroke-width="1.2"/>
   <line x1="10" y1="1.2" x2="146" y2="1.2" stroke="#f5d0fe" stroke-opacity="0.25" stroke-width="0.8"/>
-  <path d="M16 9.5 L17.6 12.8 L21.2 13.3 L18.6 15.8 L19.2 19.4 L16 17.7 L12.8 19.4 L13.4 15.8 L10.8 13.3 L14.4 12.8 Z" fill="#e879f9"/>
+  <rect x="11.5" y="9" width="9" height="11" rx="1.5" fill="none" stroke="#e879f9" stroke-width="1.4"/>
+  <line x1="14" y1="13" x2="18" y2="13" stroke="#e879f9" stroke-width="1.2"/>
+  <line x1="14" y1="16" x2="18" y2="16" stroke="#e879f9" stroke-width="1.2"/>
   <text x="27" y="18.2" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#f8fafc">writeups</text>
-  <text x="12" y="31" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#c084fc">20 cases · ★ gate</text>
+  <text x="12" y="31" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#c084fc">20 cases · archive</text>
 </svg>

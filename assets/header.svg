@@ -104,9 +104,9 @@
       <text x="16" y="26" font-size="12" fill="#94a3b8">platform</text>
       <text x="244" y="26" font-size="12" fill="#f8fafc" text-anchor="end">Hack The Box</text>
       <text x="16" y="50" font-size="12" fill="#94a3b8">rank</text>
-      <text x="244" y="50" font-size="12" fill="#a3e635" text-anchor="end">Pro Hacker</text>
+      <text x="244" y="50" font-size="12" fill="#a3e635" text-anchor="end">Pro Hacker · #619</text>
       <text x="16" y="74" font-size="12" fill="#94a3b8">level</text>
-      <text x="244" y="74" font-size="12" fill="#e9d5ff" text-anchor="end">38 · Skilled</text>
+      <text x="244" y="74" font-size="12" fill="#e9d5ff" text-anchor="end">40 · Skilled</text>
       <text x="16" y="96" font-size="12" fill="#94a3b8">status</text>
       <circle cx="186" cy="92" r="4" fill="#e879f9">
         <animate attributeName="fill-opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>

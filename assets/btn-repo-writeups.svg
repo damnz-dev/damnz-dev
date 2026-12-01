@@ -1,15 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="140" height="28" viewBox="0 0 140 28" role="img" aria-label="writeups">
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="38" viewBox="0 0 148 38" role="img" aria-label="writeups">
   <defs>
-    <linearGradient id="bgPill" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bgCard" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d0620"/>
       <stop offset="1" stop-color="#170a36"/>
     </linearGradient>
-    <linearGradient id="brPill" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="brCard" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#7c3aed"/>
       <stop offset="1" stop-color="#e879f9"/>
     </linearGradient>
   </defs>
-  <rect x="0.75" y="0.75" width="138.5" height="26.5" rx="6" fill="url(#bgPill)" stroke="url(#brPill)" stroke-width="1.1"/>
-  <path d="M16 7.5 L17.9 11.4 L22.2 12 L19.1 15 L19.8 19.3 L16 17.3 L12.2 19.3 L12.9 15 L9.8 12 L14.1 11.4 Z" fill="#e879f9"/>
-  <text x="31" y="18" font-family="Consolas, 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#f5d0fe">writeups</text>
+  <rect x="0.75" y="0.75" width="146.5" height="36.5" rx="7" fill="url(#bgCard)" stroke="url(#brCard)" stroke-width="1.2"/>
+  <line x1="10" y1="1.2" x2="138" y2="1.2" stroke="#f5d0fe" stroke-opacity="0.25" stroke-width="0.8"/>
+  <path d="M16 9.5 L17.6 12.8 L21.2 13.3 L18.6 15.8 L19.2 19.4 L16 17.7 L12.8 19.4 L13.4 15.8 L10.8 13.3 L14.4 12.8 Z" fill="#e879f9"/>
+  <text x="27" y="18.2" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" fill="#f8fafc">writeups</text>
+  <text x="12" y="30.5" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#c084fc" letter-spacing="0.3">20 cases · STAR-GATE</text>
 </svg>

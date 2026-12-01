@@ -53,23 +53,17 @@ Self-taught operator. I analyze enterprise-style networks and forensic evidence 
 
 | Repo&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | What it is | Stack |
 |:-----|:-----------|:------|
-| <a href="https://damnz-dev.github.io/unlock/?repo=sherlocks-writeups&case=dooms-day"><img src="./assets/btn-repo-sherlocks.svg?v=3" alt="sherlocks-writeups" width="156" height="38"/></a> | Purple Team &amp; DFIR investigations from Hack The Box Sherlocks (**dOOMs Day**): PCAP/log correlation and hardening. `★ Star-to-Unlock` | ![DFIR](https://img.shields.io/badge/DFIR-0d0620?style=flat-square&logo=wireshark&logoColor=c084fc) ![PurpleTeam](https://img.shields.io/badge/Purple-0d0620?style=flat-square&labelColor=0d0620&color=a855f7)<br>![Markdown](https://img.shields.io/badge/Markdown-0d0620?style=flat-square&logo=markdown&logoColor=e879f9) |
-| <a href="https://damnz-dev.github.io/unlock/?repo=writeups"><img src="./assets/btn-repo-writeups.svg?v=3" alt="writeups" width="156" height="38"/></a> | Sanitized case studies of lab attack chains: architecture, protocol analysis and defensive mitigations. No flags, no keys. `★ Star-to-Unlock` | ![Markdown](https://img.shields.io/badge/Markdown-0d0620?style=flat-square&logo=markdown&logoColor=c084fc) ![Python](https://img.shields.io/badge/Python-0d0620?style=flat-square&logo=python&logoColor=a855f7)<br>![Actions](https://img.shields.io/badge/CI-0d0620?style=flat-square&logo=githubactions&logoColor=e879f9) |
-| <a href="https://damnz-dev.github.io/"><img src="./assets/btn-repo-web.svg?v=3" alt="damnz-dev.github.io" width="156" height="38"/></a> | Bilingual (ES/EN) static CV in terminal style, strict CSP, zero JS frameworks; daily HTB sync + Zero-Auth Star Gate. | ![HTML5](https://img.shields.io/badge/HTML5-0d0620?style=flat-square&logo=html5&logoColor=c084fc) ![CSS3](https://img.shields.io/badge/CSS3-0d0620?style=flat-square&logo=css&logoColor=a855f7)<br>![Actions](https://img.shields.io/badge/Actions-0d0620?style=flat-square&logo=githubactions&logoColor=e879f9) |
+| <a href="https://github.com/damnz-dev/sherlocks-writeups"><img src="./assets/btn-repo-sherlocks.svg?v=4" alt="sherlocks-writeups" width="156" height="38"/></a> | Purple Team &amp; DFIR investigations from Hack The Box Sherlocks (**dOOMs Day**): PCAP/log correlation and hardening. | ![DFIR](https://img.shields.io/badge/DFIR-0d0620?style=flat-square&logo=wireshark&logoColor=c084fc) ![PurpleTeam](https://img.shields.io/badge/Purple-0d0620?style=flat-square&labelColor=0d0620&color=a855f7)<br>![Markdown](https://img.shields.io/badge/Markdown-0d0620?style=flat-square&logo=markdown&logoColor=e879f9) |
+| <a href="https://github.com/damnz-dev/writeups"><img src="./assets/btn-repo-writeups.svg?v=4" alt="writeups" width="156" height="38"/></a> | Sanitized case studies of lab attack chains: architecture, protocol analysis and defensive mitigations. No flags, no keys. | ![Markdown](https://img.shields.io/badge/Markdown-0d0620?style=flat-square&logo=markdown&logoColor=c084fc) ![Python](https://img.shields.io/badge/Python-0d0620?style=flat-square&logo=python&logoColor=a855f7)<br>![Actions](https://img.shields.io/badge/CI-0d0620?style=flat-square&logo=githubactions&logoColor=e879f9) |
+| <a href="https://damnz-dev.github.io/"><img src="./assets/btn-repo-web.svg?v=3" alt="damnz-dev.github.io" width="156" height="38"/></a> | Bilingual (ES/EN) static CV in terminal style, strict CSP, zero JS frameworks; daily HTB sync via GitHub Actions. | ![HTML5](https://img.shields.io/badge/HTML5-0d0620?style=flat-square&logo=html5&logoColor=c084fc) ![CSS3](https://img.shields.io/badge/CSS3-0d0620?style=flat-square&logo=css&logoColor=a855f7)<br>![Actions](https://img.shields.io/badge/Actions-0d0620?style=flat-square&logo=githubactions&logoColor=e879f9) |
 
 <p align="center"><img src="./assets/divider.svg" width="900" alt=""/></p>
 
 ### `$ cat writeups/INDEX`
 
 <p align="center">
-  <a href="https://damnz-dev.github.io/unlock/?repo=writeups">
+  <a href="https://github.com/damnz-dev/writeups">
     <img src="./assets/casefiles.svg?v=5" width="900" alt="Case files archive"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://damnz-dev.github.io/unlock/?repo=writeups">
-    <img src="./assets/btn-star-gate.svg" height="24" alt="Star-to-Unlock Zero-Auth"/>
   </a>
 </p>
 
@@ -84,7 +78,7 @@ Self-taught operator. I analyze enterprise-style networks and forensic evidence 
 <!-- WRITEUPS:END -->
 
 <p align="center">
-  <a href="https://damnz-dev.github.io/unlock/?repo=writeups">
+  <a href="https://github.com/damnz-dev/writeups">
     <img src="https://img.shields.io/badge/ARCHIVE-FULL_INDEX_&_TEMPLATE_INSIDE-0d0620?style=flat-square&labelColor=070312&color=7c3aed" alt="Full archive"/>
   </a>
 </p>

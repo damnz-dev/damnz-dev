@@ -1,11 +1,12 @@
 <p align="center">
-  <img src="./assets/header.svg?v=3" width="900" alt="DAMNZ — Purple Team · Defensive / Offensive"/>
+  <img src="./assets/header.svg?v=4" width="900" alt="DAMNZ — Purple Team · Defensive / Offensive"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HACK_THE_BOX-PRO_HACKER-070312?style=for-the-badge&logo=hackthebox&logoColor=a3e635&labelColor=070312&color=2e1065" alt="HTB Pro Hacker"/>
-  <img src="https://img.shields.io/badge/LEVEL-38_·_SKILLED-070312?style=for-the-badge&labelColor=070312&color=4c1d95" alt="Level 38 Skilled"/>
-  <img src="https://img.shields.io/badge/SEASON_12-RUBY_TIER-070312?style=for-the-badge&labelColor=070312&color=be123c" alt="Season 12 Ruby Tier"/>
+  <img src="https://img.shields.io/badge/GLOBAL_RANK-%23619-070312?style=for-the-badge&labelColor=070312&color=7c3aed" alt="Global Rank #619"/>
+  <img src="https://img.shields.io/badge/LEVEL-40_·_SKILLED-070312?style=for-the-badge&labelColor=070312&color=4c1d95" alt="Level 40 Skilled"/>
+  <img src="https://img.shields.io/badge/SEASON_12-RUBY_%231812-070312?style=for-the-badge&labelColor=070312&color=be123c" alt="Season 12 Ruby #1812"/>
 </p>
 
 <p align="center">
@@ -52,9 +53,9 @@ Self-taught operator. I analyze enterprise-style networks and forensic evidence 
 
 | Repo | What it is | Stack |
 |:-----|:-----------|:------|
-| <a href="https://damnz-dev.github.io/unlock/?repo=sherlocks-writeups&case=dooms-day"><img src="./assets/btn-repo-sherlocks.svg" alt="sherlocks-writeups" height="28"/></a> | Purple Team &amp; DFIR investigations from Hack The Box Sherlocks (starting with **dOOMs Day** · `2026-11-12`): PCAP/log correlation and hardening. `★ Star-to-Unlock` | ![DFIR](https://img.shields.io/badge/DFIR-0d0620?style=flat-square&logo=wireshark&logoColor=c084fc) ![PurpleTeam](https://img.shields.io/badge/Purple_Team-0d0620?style=flat-square&labelColor=0d0620&color=a855f7) ![Markdown](https://img.shields.io/badge/Markdown-0d0620?style=flat-square&logo=markdown&logoColor=e879f9) |
-| <a href="https://damnz-dev.github.io/unlock/?repo=writeups"><img src="./assets/btn-repo-writeups.svg" alt="writeups" height="28"/></a> | Sanitized case studies of lab attack chains: architecture, protocol analysis and defensive mitigations. No flags, no credentials, no step-by-step. `★ Star-to-Unlock` | ![Markdown](https://img.shields.io/badge/Markdown-0d0620?style=flat-square&logo=markdown&logoColor=c084fc) ![Python](https://img.shields.io/badge/Python-0d0620?style=flat-square&logo=python&logoColor=a855f7) ![Actions](https://img.shields.io/badge/CI-0d0620?style=flat-square&logo=githubactions&logoColor=e879f9) |
-| <a href="https://damnz-dev.github.io/"><img src="./assets/btn-repo-web.svg" alt="damnz-dev.github.io" height="28"/></a> | Bilingual (ES/EN) static CV in terminal style, strict CSP, zero JS frameworks; daily HTB sync via GitHub Actions + Zero-Auth Star Gate. | ![HTML5](https://img.shields.io/badge/HTML5-0d0620?style=flat-square&logo=html5&logoColor=c084fc) ![CSS3](https://img.shields.io/badge/CSS3-0d0620?style=flat-square&logo=css&logoColor=a855f7) ![Actions](https://img.shields.io/badge/Actions-0d0620?style=flat-square&logo=githubactions&logoColor=e879f9) |
+| <a href="https://damnz-dev.github.io/unlock/?repo=sherlocks-writeups&case=dooms-day"><img src="./assets/btn-repo-sherlocks.svg?v=2" alt="sherlocks-writeups" width="148" height="38"/></a> | Purple Team &amp; DFIR investigations from Hack The Box Sherlocks (**dOOMs Day**): PCAP/log correlation and hardening. `★ Star-to-Unlock` | ![DFIR](https://img.shields.io/badge/DFIR-0d0620?style=flat-square&logo=wireshark&logoColor=c084fc) ![PurpleTeam](https://img.shields.io/badge/Purple-0d0620?style=flat-square&labelColor=0d0620&color=a855f7)<br>![Markdown](https://img.shields.io/badge/Markdown-0d0620?style=flat-square&logo=markdown&logoColor=e879f9) |
+| <a href="https://damnz-dev.github.io/unlock/?repo=writeups"><img src="./assets/btn-repo-writeups.svg?v=2" alt="writeups" width="148" height="38"/></a> | Sanitized case studies of lab attack chains: architecture, protocol analysis and defensive mitigations. No flags, no keys. `★ Star-to-Unlock` | ![Markdown](https://img.shields.io/badge/Markdown-0d0620?style=flat-square&logo=markdown&logoColor=c084fc) ![Python](https://img.shields.io/badge/Python-0d0620?style=flat-square&logo=python&logoColor=a855f7)<br>![Actions](https://img.shields.io/badge/CI-0d0620?style=flat-square&logo=githubactions&logoColor=e879f9) |
+| <a href="https://damnz-dev.github.io/"><img src="./assets/btn-repo-web.svg?v=2" alt="damnz-dev.github.io" width="148" height="38"/></a> | Bilingual (ES/EN) static CV in terminal style, strict CSP, zero JS frameworks; daily HTB sync + Zero-Auth Star Gate. | ![HTML5](https://img.shields.io/badge/HTML5-0d0620?style=flat-square&logo=html5&logoColor=c084fc) ![CSS3](https://img.shields.io/badge/CSS3-0d0620?style=flat-square&logo=css&logoColor=a855f7)<br>![Actions](https://img.shields.io/badge/Actions-0d0620?style=flat-square&logo=githubactions&logoColor=e879f9) |
 
 <p align="center"><img src="./assets/divider.svg" width="900" alt=""/></p>
 
@@ -62,7 +63,7 @@ Self-taught operator. I analyze enterprise-style networks and forensic evidence 
 
 <p align="center">
   <a href="https://damnz-dev.github.io/unlock/?repo=writeups">
-    <img src="./assets/casefiles.svg?v=4" width="900" alt="Case files archive"/>
+    <img src="./assets/casefiles.svg?v=5" width="900" alt="Case files archive"/>
   </a>
 </p>
 
@@ -75,11 +76,11 @@ Self-taught operator. I analyze enterprise-style networks and forensic evidence 
 <!-- WRITEUPS:START -->
 | # | Case | Category | Difficulty | Link |
 |:-:|:-----|:--------:|:----------:|:----:|
-| `17` | **Takeoff**<br><sub>Go Template SSTI, Custom Binary Token Forgery & Container Bind Escapes</sub> | <img src="https://img.shields.io/badge/Machines-a855f7?style=flat-square&labelColor=0d0620" alt="Machines"/> | <img src="https://img.shields.io/badge/Hard-f43f5e?style=flat-square&labelColor=0d0620" alt="hard"/> | <a href="https://damnz-dev.github.io/unlock/?repo=writeups&cat=machines&case=takeoff"><img src="./assets/btn-unlock.svg" alt="Unlock Takeoff" height="20"/></a> |
-| `16` | **Paperwork**<br><sub>Printer Job Language Traversal & UNIX Socket Descriptor Exposure</sub> | <img src="https://img.shields.io/badge/Machines-a855f7?style=flat-square&labelColor=0d0620" alt="Machines"/> | <img src="https://img.shields.io/badge/Easy-34d399?style=flat-square&labelColor=0d0620" alt="easy"/> | <a href="https://damnz-dev.github.io/unlock/?repo=writeups&cat=machines&case=paperwork"><img src="./assets/btn-unlock.svg" alt="Unlock Paperwork" height="20"/></a> |
-| `15` | **Oraculo**<br><sub>Indirect RAG Prompt Injection, Loopback Resolver Abuse & Unsigned Plugins</sub> | <img src="https://img.shields.io/badge/Machines-a855f7?style=flat-square&labelColor=0d0620" alt="Machines"/> | <img src="https://img.shields.io/badge/Medium-fbbf24?style=flat-square&labelColor=0d0620" alt="medium"/> | <a href="https://damnz-dev.github.io/unlock/?repo=writeups&cat=machines&case=oraculo"><img src="./assets/btn-unlock.svg" alt="Unlock Oraculo" height="20"/></a> |
-| `14` | **Nimbus**<br><sub>SSRF Metadata Bypass, Async Queue RCE & Build Container Escape</sub> | <img src="https://img.shields.io/badge/Machines-a855f7?style=flat-square&labelColor=0d0620" alt="Machines"/> | <img src="https://img.shields.io/badge/Hard-f43f5e?style=flat-square&labelColor=0d0620" alt="hard"/> | <a href="https://damnz-dev.github.io/unlock/?repo=writeups&cat=machines&case=nimbus"><img src="./assets/btn-unlock.svg" alt="Unlock Nimbus" height="20"/></a> |
-| `13` | **Enigma**<br><sub>NFS/Mail Exposure, Authenticated CMS RCE & Loopback Console Injection</sub> | <img src="https://img.shields.io/badge/Machines-a855f7?style=flat-square&labelColor=0d0620" alt="Machines"/> | <img src="https://img.shields.io/badge/Easy-34d399?style=flat-square&labelColor=0d0620" alt="easy"/> | <a href="https://damnz-dev.github.io/unlock/?repo=writeups&cat=machines&case=enigma"><img src="./assets/btn-unlock.svg" alt="Unlock Enigma" height="20"/></a> |
+| `20` | **Unclaimed**<br><sub>Text-to-SQL Prompt Injection, Database Impersonation & SeBackupPrivilege Abuse</sub> | <img src="https://img.shields.io/badge/Machines-a855f7?style=flat-square&labelColor=0d0620" alt="Machines"/> | <img src="https://img.shields.io/badge/Medium-fbbf24?style=flat-square&labelColor=0d0620" alt="medium"/> | <a href="https://damnz-dev.github.io/unlock/?repo=writeups&cat=machines&case=unclaimed"><img src="./assets/btn-unlock.svg" alt="Unlock Unclaimed" height="20"/></a> |
+| `19` | **Takeoff**<br><sub>Go Template SSTI, Custom Binary Token Forgery & Container Bind Escapes</sub> | <img src="https://img.shields.io/badge/Machines-a855f7?style=flat-square&labelColor=0d0620" alt="Machines"/> | <img src="https://img.shields.io/badge/Hard-f43f5e?style=flat-square&labelColor=0d0620" alt="hard"/> | <a href="https://damnz-dev.github.io/unlock/?repo=writeups&cat=machines&case=takeoff"><img src="./assets/btn-unlock.svg" alt="Unlock Takeoff" height="20"/></a> |
+| `18` | **Paperwork**<br><sub>Printer Job Language Traversal & UNIX Socket Descriptor Exposure</sub> | <img src="https://img.shields.io/badge/Machines-a855f7?style=flat-square&labelColor=0d0620" alt="Machines"/> | <img src="https://img.shields.io/badge/Easy-34d399?style=flat-square&labelColor=0d0620" alt="easy"/> | <a href="https://damnz-dev.github.io/unlock/?repo=writeups&cat=machines&case=paperwork"><img src="./assets/btn-unlock.svg" alt="Unlock Paperwork" height="20"/></a> |
+| `17` | **Oraculo**<br><sub>Indirect RAG Prompt Injection, Loopback Resolver Abuse & Unsigned Plugins</sub> | <img src="https://img.shields.io/badge/Machines-a855f7?style=flat-square&labelColor=0d0620" alt="Machines"/> | <img src="https://img.shields.io/badge/Medium-fbbf24?style=flat-square&labelColor=0d0620" alt="medium"/> | <a href="https://damnz-dev.github.io/unlock/?repo=writeups&cat=machines&case=oraculo"><img src="./assets/btn-unlock.svg" alt="Unlock Oraculo" height="20"/></a> |
+| `16` | **Nimbus**<br><sub>SSRF Metadata Bypass, Async Queue RCE & Build Container Escape</sub> | <img src="https://img.shields.io/badge/Machines-a855f7?style=flat-square&labelColor=0d0620" alt="Machines"/> | <img src="https://img.shields.io/badge/Hard-f43f5e?style=flat-square&labelColor=0d0620" alt="hard"/> | <a href="https://damnz-dev.github.io/unlock/?repo=writeups&cat=machines&case=nimbus"><img src="./assets/btn-unlock.svg" alt="Unlock Nimbus" height="20"/></a> |
 <!-- WRITEUPS:END -->
 
 <p align="center">

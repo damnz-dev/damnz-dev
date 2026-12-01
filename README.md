@@ -1,29 +1,29 @@
 <p align="center">
-  <img src="./assets/header.svg?v=2" width="900" alt="DAMNZ — Purple Team · Defensive / Offensive"/>
+  <img src="./assets/header.svg?v=3" width="900" alt="DAMNZ — Purple Team · Defensive / Offensive"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HACK_THE_BOX-PRO_HACKER-0b1117?style=for-the-badge&logo=hackthebox&logoColor=a3e635&labelColor=0b1117&color=1f2a33" alt="HTB Pro Hacker"/>
-  <img src="https://img.shields.io/badge/LEVEL-38_·_SKILLED-0b1117?style=for-the-badge&labelColor=0b1117&color=1f2a33" alt="Level 38 Skilled"/>
-  <img src="https://img.shields.io/badge/SEASON_12-RUBY_TIER-0b1117?style=for-the-badge&labelColor=0b1117&color=9f1239" alt="Season 12 Ruby Tier"/>
+  <img src="https://img.shields.io/badge/HACK_THE_BOX-PRO_HACKER-070312?style=for-the-badge&logo=hackthebox&logoColor=a3e635&labelColor=070312&color=2e1065" alt="HTB Pro Hacker"/>
+  <img src="https://img.shields.io/badge/LEVEL-38_·_SKILLED-070312?style=for-the-badge&labelColor=070312&color=4c1d95" alt="Level 38 Skilled"/>
+  <img src="https://img.shields.io/badge/SEASON_12-RUBY_TIER-070312?style=for-the-badge&labelColor=070312&color=be123c" alt="Season 12 Ruby Tier"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AREA-PURPLE_TEAM_·_HTB-5eead4?style=flat-square&labelColor=0b1117" alt="Purple Team / HTB"/>
-  <img src="https://img.shields.io/badge/AREA-AI_AGENTS_·_MCP-5eead4?style=flat-square&labelColor=0b1117" alt="AI agents / MCP"/>
-  <img src="https://img.shields.io/badge/AREA-SECURITY_AUTOMATION-5eead4?style=flat-square&labelColor=0b1117" alt="Security automation"/>
-  <img src="https://img.shields.io/badge/AREA-RF_·_HARDWARE-5eead4?style=flat-square&labelColor=0b1117" alt="RF / hardware"/>
+  <img src="https://img.shields.io/badge/AREA-PURPLE_TEAM_·_HTB-a855f7?style=flat-square&labelColor=0d0620" alt="Purple Team / HTB"/>
+  <img src="https://img.shields.io/badge/AREA-AI_AGENTS_·_MCP-c084fc?style=flat-square&labelColor=0d0620" alt="AI agents / MCP"/>
+  <img src="https://img.shields.io/badge/AREA-SECURITY_AUTOMATION-e879f9?style=flat-square&labelColor=0d0620" alt="Security automation"/>
+  <img src="https://img.shields.io/badge/AREA-RF_·_HARDWARE-7c3aed?style=flat-square&labelColor=0d0620" alt="RF / hardware"/>
 </p>
 
----
+<p align="center"><img src="./assets/divider.svg" width="900" alt=""/></p>
 
 ### `$ whoami`
 
 <p align="center">
-  <img src="https://img.shields.io/badge/●-OPERATOR_ACTIVE-0b1117?style=flat-square&labelColor=0b1117&color=22c55e" alt="active"/>
-  <img src="https://img.shields.io/badge/handle-damnz--dev-0b1117?style=flat-square&labelColor=0b1117&color=1f2a33" alt="handle"/>
-  <img src="https://img.shields.io/badge/labs-Hack_The_Box-0b1117?style=flat-square&labelColor=0b1117&color=a3e635" alt="HTB"/>
-  <img src="https://img.shields.io/badge/focus-AD_·_Linux_·_Web_·_AI-0b1117?style=flat-square&labelColor=0b1117&color=5eead4" alt="focus"/>
+  <img src="https://img.shields.io/badge/●-OPERATOR_ACTIVE-0d0620?style=flat-square&labelColor=070312&color=34d399" alt="active"/>
+  <img src="https://img.shields.io/badge/handle-damnz--dev-0d0620?style=flat-square&labelColor=070312&color=4c1d95" alt="handle"/>
+  <img src="https://img.shields.io/badge/labs-Hack_The_Box-0d0620?style=flat-square&labelColor=070312&color=7c3aed" alt="HTB"/>
+  <img src="https://img.shields.io/badge/focus-AD_·_Linux_·_Web_·_AI-0d0620?style=flat-square&labelColor=070312&color=a855f7" alt="focus"/>
 </p>
 
 ```text
@@ -36,7 +36,7 @@ signal   : SDR analysis · microwave dish alignment (Ku / C) · 2.4 GHz telemetr
 
 Self-taught operator. I analyze enterprise-style networks and forensic evidence (PCAP/logs) from both sides — attack chains, protocol seams and defensive mitigations — never the keys.
 
----
+<p align="center"><img src="./assets/divider.svg" width="900" alt=""/></p>
 
 ### `$ cat rank.txt`
 
@@ -46,23 +46,29 @@ Self-taught operator. I analyze enterprise-style networks and forensic evidence 
   </a>
 </p>
 
----
+<p align="center"><img src="./assets/divider.svg" width="900" alt=""/></p>
 
 ### `$ ls ~/repos --featured`
 
 | Repo | What it is | Stack |
 |:-----|:-----------|:------|
-| [**sherlocks-writeups**](https://github.com/damnz-dev/sherlocks-writeups) | Purple Team &amp; DFIR investigations from Hack The Box Sherlocks (starting with **dOOMs Day** · `2026-11-12`): PCAP/log correlation and hardening. | ![DFIR](https://img.shields.io/badge/DFIR-0b1117?style=flat-square&logo=wireshark&logoColor=5eead4) ![PurpleTeam](https://img.shields.io/badge/Purple_Team-0b1117?style=flat-square&labelColor=0b1117&color=a855f7) ![Markdown](https://img.shields.io/badge/Markdown-0b1117?style=flat-square&logo=markdown&logoColor=5eead4) |
-| [**writeups**](https://github.com/damnz-dev/writeups) | Sanitized case studies of lab attack chains: architecture, protocol analysis and defensive mitigations. No flags, no credentials, no step-by-step. | ![Markdown](https://img.shields.io/badge/Markdown-0b1117?style=flat-square&logo=markdown&logoColor=5eead4) ![Python](https://img.shields.io/badge/Python-0b1117?style=flat-square&logo=python&logoColor=5eead4) ![Actions](https://img.shields.io/badge/CI-0b1117?style=flat-square&logo=githubactions&logoColor=5eead4) |
-| [**damnz-dev.github.io**](https://github.com/damnz-dev/damnz-dev.github.io) | Bilingual (ES/EN) static CV in terminal style, strict CSP, zero JS frameworks; daily HTB sync via GitHub Actions. | ![HTML5](https://img.shields.io/badge/HTML5-0b1117?style=flat-square&logo=html5&logoColor=5eead4) ![CSS3](https://img.shields.io/badge/CSS3-0b1117?style=flat-square&logo=css&logoColor=5eead4) ![Actions](https://img.shields.io/badge/Actions-0b1117?style=flat-square&logo=githubactions&logoColor=5eead4) |
+| <a href="https://damnz-dev.github.io/unlock/?repo=sherlocks-writeups&case=dooms-day"><img src="./assets/btn-repo-sherlocks.svg" alt="sherlocks-writeups" height="28"/></a> | Purple Team &amp; DFIR investigations from Hack The Box Sherlocks (starting with **dOOMs Day** · `2026-11-12`): PCAP/log correlation and hardening. `★ Star-to-Unlock` | ![DFIR](https://img.shields.io/badge/DFIR-0d0620?style=flat-square&logo=wireshark&logoColor=c084fc) ![PurpleTeam](https://img.shields.io/badge/Purple_Team-0d0620?style=flat-square&labelColor=0d0620&color=a855f7) ![Markdown](https://img.shields.io/badge/Markdown-0d0620?style=flat-square&logo=markdown&logoColor=e879f9) |
+| <a href="https://damnz-dev.github.io/unlock/?repo=writeups"><img src="./assets/btn-repo-writeups.svg" alt="writeups" height="28"/></a> | Sanitized case studies of lab attack chains: architecture, protocol analysis and defensive mitigations. No flags, no credentials, no step-by-step. `★ Star-to-Unlock` | ![Markdown](https://img.shields.io/badge/Markdown-0d0620?style=flat-square&logo=markdown&logoColor=c084fc) ![Python](https://img.shields.io/badge/Python-0d0620?style=flat-square&logo=python&logoColor=a855f7) ![Actions](https://img.shields.io/badge/CI-0d0620?style=flat-square&logo=githubactions&logoColor=e879f9) |
+| <a href="https://damnz-dev.github.io/"><img src="./assets/btn-repo-web.svg" alt="damnz-dev.github.io" height="28"/></a> | Bilingual (ES/EN) static CV in terminal style, strict CSP, zero JS frameworks; daily HTB sync via GitHub Actions + Zero-Auth Star Gate. | ![HTML5](https://img.shields.io/badge/HTML5-0d0620?style=flat-square&logo=html5&logoColor=c084fc) ![CSS3](https://img.shields.io/badge/CSS3-0d0620?style=flat-square&logo=css&logoColor=a855f7) ![Actions](https://img.shields.io/badge/Actions-0d0620?style=flat-square&logo=githubactions&logoColor=e879f9) |
 
----
+<p align="center"><img src="./assets/divider.svg" width="900" alt=""/></p>
 
 ### `$ cat writeups/INDEX`
 
 <p align="center">
-  <a href="https://github.com/damnz-dev/writeups">
-    <img src="./assets/casefiles.svg?v=3" width="900" alt="Case files archive"/>
+  <a href="https://damnz-dev.github.io/unlock/?repo=writeups">
+    <img src="./assets/casefiles.svg?v=4" width="900" alt="Case files archive"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://damnz-dev.github.io/unlock/?repo=writeups">
+    <img src="./assets/btn-star-gate.svg" height="24" alt="Star-to-Unlock Zero-Auth"/>
   </a>
 </p>
 
@@ -76,49 +82,54 @@ Self-taught operator. I analyze enterprise-style networks and forensic evidence 
 | `13` | **Enigma**<br><sub>NFS/Mail Exposure, Authenticated CMS RCE & Loopback Console Injection</sub> | <img src="https://img.shields.io/badge/Machines-a855f7?style=flat-square&labelColor=0d0620" alt="Machines"/> | <img src="https://img.shields.io/badge/Easy-34d399?style=flat-square&labelColor=0d0620" alt="easy"/> | <a href="https://damnz-dev.github.io/unlock/?repo=writeups&cat=machines&case=enigma"><img src="./assets/btn-unlock.svg" alt="Unlock Enigma" height="20"/></a> |
 <!-- WRITEUPS:END -->
 
-<p align="center"><sub>Auto-synced from <a href="https://github.com/damnz-dev/writeups">damnz-dev/writeups</a> · full table, category folders &amp; template inside.</sub></p>
+<p align="center">
+  <a href="https://damnz-dev.github.io/unlock/?repo=writeups">
+    <img src="https://img.shields.io/badge/ARCHIVE-FULL_INDEX_&_TEMPLATE_INSIDE-0d0620?style=flat-square&labelColor=070312&color=7c3aed" alt="Full archive"/>
+  </a>
+</p>
 
----
+<p align="center"><img src="./assets/divider.svg" width="900" alt=""/></p>
 
 ### `$ cat stack.txt`
 
 <p align="center"><sub><b>LANGUAGES</b></sub></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-0b1117?style=for-the-badge&logo=python&logoColor=5eead4" alt="Python"/>
-  <img src="https://img.shields.io/badge/C-0b1117?style=for-the-badge&logo=c&logoColor=5eead4" alt="C"/>
-  <img src="https://img.shields.io/badge/C++-0b1117?style=for-the-badge&logo=cplusplus&logoColor=5eead4" alt="C++"/>
-  <img src="https://img.shields.io/badge/HTML5-0b1117?style=for-the-badge&logo=html5&logoColor=5eead4" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-0b1117?style=for-the-badge&logo=css&logoColor=5eead4" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Python-0d0620?style=for-the-badge&logo=python&logoColor=c084fc" alt="Python"/>
+  <img src="https://img.shields.io/badge/C-0d0620?style=for-the-badge&logo=c&logoColor=a855f7" alt="C"/>
+  <img src="https://img.shields.io/badge/C++-0d0620?style=for-the-badge&logo=cplusplus&logoColor=e879f9" alt="C++"/>
+  <img src="https://img.shields.io/badge/HTML5-0d0620?style=for-the-badge&logo=html5&logoColor=c084fc" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-0d0620?style=for-the-badge&logo=css&logoColor=a855f7" alt="CSS3"/>
 </p>
 
 <p align="center"><sub><b>PURPLE TEAM SURFACE (DEFENSIVE / OFFENSIVE)</b></sub></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Active_Directory-0b1117?style=for-the-badge&logo=windows&logoColor=5eead4" alt="Active Directory"/>
-  <img src="https://img.shields.io/badge/Linux_privesc-0b1117?style=for-the-badge&logo=linux&logoColor=5eead4" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Web_AppSec-0b1117?style=for-the-badge&logo=owasp&logoColor=5eead4" alt="Web AppSec"/>
-  <img src="https://img.shields.io/badge/AI_agent_security-0b1117?style=for-the-badge&labelColor=0b1117" alt="AI agent security"/>
+  <img src="https://img.shields.io/badge/Active_Directory-0d0620?style=for-the-badge&logo=windows&logoColor=c084fc" alt="Active Directory"/>
+  <img src="https://img.shields.io/badge/Linux_privesc-0d0620?style=for-the-badge&logo=linux&logoColor=a855f7" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Web_AppSec-0d0620?style=for-the-badge&logo=owasp&logoColor=e879f9" alt="Web AppSec"/>
+  <img src="https://img.shields.io/badge/AI_agent_security-0d0620?style=for-the-badge&labelColor=0d0620&color=4c1d95" alt="AI agent security"/>
 </p>
 
 <p align="center"><sub><b>TOOLING &amp; PLATFORMS</b></sub></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Model_Context_Protocol-0b1117?style=for-the-badge&labelColor=0b1117" alt="MCP"/>
-  <img src="https://img.shields.io/badge/Chrome_DevTools_Protocol-0b1117?style=for-the-badge&logo=googlechrome&logoColor=5eead4" alt="CDP"/>
-  <img src="https://img.shields.io/badge/SDL2-0b1117?style=for-the-badge&labelColor=0b1117" alt="SDL2"/>
-  <img src="https://img.shields.io/badge/SDR-0b1117?style=for-the-badge&labelColor=0b1117" alt="SDR"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-0b1117?style=for-the-badge&logo=githubactions&logoColor=5eead4" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Hack_The_Box-0b1117?style=for-the-badge&logo=hackthebox&logoColor=a3e635" alt="Hack The Box"/>
+  <img src="https://img.shields.io/badge/Model_Context_Protocol-0d0620?style=for-the-badge&labelColor=0d0620&color=4c1d95" alt="MCP"/>
+  <img src="https://img.shields.io/badge/Chrome_DevTools_Protocol-0d0620?style=for-the-badge&logo=googlechrome&logoColor=c084fc" alt="CDP"/>
+  <img src="https://img.shields.io/badge/SDL2-0d0620?style=for-the-badge&labelColor=0d0620&color=4c1d95" alt="SDL2"/>
+  <img src="https://img.shields.io/badge/SDR-0d0620?style=for-the-badge&labelColor=0d0620&color=4c1d95" alt="SDR"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-0d0620?style=for-the-badge&logo=githubactions&logoColor=e879f9" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/Hack_The_Box-0d0620?style=for-the-badge&logo=hackthebox&logoColor=a3e635" alt="Hack The Box"/>
 </p>
 
----
+<p align="center"><img src="./assets/divider.svg" width="900" alt=""/></p>
 
 ### `$ cat contact`
 
 <p align="center">
-  <a href="https://github.com/damnz-dev"><img src="https://img.shields.io/badge/GitHub-damnz--dev-0b1117?style=for-the-badge&logo=github&logoColor=5eead4" alt="GitHub damnz-dev"/></a>
+  <a href="https://github.com/damnz-dev"><img src="https://img.shields.io/badge/GitHub-damnz--dev-0d0620?style=for-the-badge&logo=github&logoColor=c084fc&labelColor=070312&color=2e1065" alt="GitHub damnz-dev"/></a>
+  <a href="https://damnz-dev.github.io/"><img src="https://img.shields.io/badge/Web-damnz--dev.github.io-0d0620?style=for-the-badge&labelColor=070312&color=4c1d95" alt="damnz-dev.github.io"/></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%22Read_the_architecture%2C_not_the_answer_key.%22-0b1117?style=for-the-badge&labelColor=0b1117&color=1f2a33" alt="motto"/>
+  <img src="https://img.shields.io/badge/%22Read_the_architecture%2C_not_the_answer_key.%22-070312?style=for-the-badge&labelColor=070312&color=2e1065" alt="motto"/>
 </p>
 
-<p align="center"><sub>— <i>DAMNZ</i> · <code>● CLEARANCE: PUBLIC</code></sub></p>
+<p align="center"><sub>— <i>DAMNZ</i> · <code>★ CLEARANCE: PUBLIC</code></sub></p>

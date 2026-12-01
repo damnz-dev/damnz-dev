@@ -14,7 +14,7 @@ from xml.sax.saxutils import escape
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 INDEX_URL = "https://raw.githubusercontent.com/damnz-dev/writeups/main/index.json"
-GATE_BASE = "https://damnz-dev.github.io/unlock/"
+REPO_URL = "https://github.com/damnz-dev/writeups"
 LATEST = 5
 BG = "0d0620"
 
@@ -49,17 +49,11 @@ def render_table(entries: list[dict]) -> str:
         name, color = CATEGORIES.get(cat, (cat, "#94a3b8"))
         diff = e.get("difficulty", "unrated")
         title = f"**{e['title']}**" + (f"<br><sub>{e['subtitle']}</sub>" if e.get("subtitle") else "")
-        slug = pathlib.PurePosixPath(e.get("path", "")).stem or e["title"].lower().replace(" ", "-")
-        gate_url = (
-            f"{GATE_BASE}?repo=writeups"
-            f"&cat={urllib.parse.quote(cat)}"
-            f"&case={urllib.parse.quote(slug)}"
-        )
         rows.append(
             f"| `{e['id']}` | {title} "
             f"| <img src=\"{badge(name, color.lstrip('#'))}\" alt=\"{name}\"/> "
             f"| <img src=\"{badge(diff.title(), DIFFICULTY.get(diff, '475569'))}\" alt=\"{diff}\"/> "
-            f"| <a href=\"{gate_url}\"><img src=\"./assets/btn-unlock.svg\" alt=\"Unlock {escape(e['title'])}\" height=\"20\"/></a> |"
+            f"| <a href=\"{e['url']}\"><img src=\"./assets/btn-open.svg\" alt=\"Open {escape(e['title'])}\" height=\"20\"/></a> |"
         )
     return head + "\n" + "\n".join(rows)
 

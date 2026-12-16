@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./assets/header.svg?v=5" width="900" alt="DAMNZ — Purple Team · Defensive / Offensive"/>
+  <img src="./assets/header.svg?v=6" width="900" alt="DAMNZ — Purple Team · Defensive / Offensive"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HACK_THE_BOX-ELITE_HACKER-070312?style=for-the-badge&logo=hackthebox&logoColor=a3e635&labelColor=070312&color=2e1065" alt="HTB Elite Hacker"/>
-  <img src="https://img.shields.io/badge/GLOBAL_RANK-%23103-070312?style=for-the-badge&labelColor=070312&color=7c3aed" alt="Global Rank #103"/>
+  <img src="https://img.shields.io/badge/GLOBAL_RANK-%2390-070312?style=for-the-badge&labelColor=070312&color=7c3aed" alt="Global Rank #90"/>
   <img src="https://img.shields.io/badge/CHILE-TOP_2_(%232)-070312?style=for-the-badge&labelColor=070312&color=a855f7" alt="Top 2 Chile"/>
   <img src="https://img.shields.io/badge/CHALLENGES-186-070312?style=for-the-badge&labelColor=070312&color=4c1d95" alt="186 Challenges"/>
   <img src="https://img.shields.io/badge/SEASON_12-RUBY_%231812-070312?style=for-the-badge&labelColor=070312&color=be123c" alt="Season 12 Ruby #1812"/>

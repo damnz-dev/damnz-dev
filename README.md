@@ -86,6 +86,20 @@ Self-taught operator. I analyze enterprise-style networks and forensic evidence 
 
 <p align="center"><img src="./assets/divider.svg" width="900" alt=""/></p>
 
+### `$ ls ~/my-tools` · My Own Tools
+
+<p align="center">
+  <a href="https://github.com/damnz-dev/scope-radar">
+    <img src="./assets/tools.svg" width="900" alt="My Own Tools — 01 released"/>
+  </a>
+</p>
+
+| Tool&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | What it does | Stack | &nbsp;&nbsp;&nbsp;Status&nbsp;&nbsp;&nbsp; |
+|:-----|:-------------|:------|:------:|
+| <a href="https://github.com/damnz-dev/scope-radar"><img src="./assets/btn-tool-scope-radar.svg" alt="scope-radar" width="156" height="38"/></a> | Deterministic HackerOne scope &amp; bounty signal ranker across 5 security auditor profiles (Web, Mobile, IoT, Web3) with MAD scoring and CLI/Discord output. | ![Node.js](https://img.shields.io/badge/Node.js-0d0620?style=flat-square&logo=nodedotjs&logoColor=c084fc) ![CLI](https://img.shields.io/badge/CLI-0d0620?style=flat-square&labelColor=0d0620&color=7c3aed)<br>![HackerOne](https://img.shields.io/badge/HackerOne-0d0620?style=flat-square&logo=hackerone&logoColor=e879f9) ![MIT](https://img.shields.io/badge/MIT-0d0620?style=flat-square&labelColor=0d0620&color=4c1d95) | <a href="https://github.com/damnz-dev/scope-radar/actions/workflows/test.yml"><img src="https://github.com/damnz-dev/scope-radar/actions/workflows/test.yml/badge.svg" alt="CI"/></a><br><a href="https://github.com/damnz-dev/scope-radar"><img src="./assets/btn-open.svg" alt="Open scope-radar" width="86" height="20"/></a> |
+
+<p align="center"><img src="./assets/divider.svg" width="900" alt=""/></p>
+
 ### `$ cat stack.txt`
 
 <p align="center"><sub><b>LANGUAGES</b></sub></p>

@@ -56,6 +56,7 @@ Self-taught operator. I analyze enterprise-style networks and forensic evidence 
 |:-----|:-----------|:------|
 | <a href="https://github.com/damnz-dev/sherlocks-writeups"><img src="./assets/btn-repo-sherlocks.svg?v=4" alt="sherlocks-writeups" width="156" height="38"/></a> | Purple Team &amp; DFIR investigations from Hack The Box Sherlocks (**dOOMs Day**): PCAP/log correlation and hardening. | ![DFIR](https://img.shields.io/badge/DFIR-0d0620?style=flat-square&logo=wireshark&logoColor=c084fc) ![PurpleTeam](https://img.shields.io/badge/Purple-0d0620?style=flat-square&labelColor=0d0620&color=a855f7)<br>![Markdown](https://img.shields.io/badge/Markdown-0d0620?style=flat-square&logo=markdown&logoColor=e879f9) |
 | <a href="https://github.com/damnz-dev/writeups"><img src="./assets/btn-repo-writeups.svg?v=5" alt="writeups" width="156" height="38"/></a> | Sanitized case studies of lab attack chains: architecture, protocol analysis and defensive mitigations. No flags, no keys. | ![Markdown](https://img.shields.io/badge/Markdown-0d0620?style=flat-square&logo=markdown&logoColor=c084fc) ![Python](https://img.shields.io/badge/Python-0d0620?style=flat-square&logo=python&logoColor=a855f7)<br>![Actions](https://img.shields.io/badge/CI-0d0620?style=flat-square&logo=githubactions&logoColor=e879f9) |
+| <a href="https://github.com/damnz-dev/own-tools"><img src="./assets/btn-repo-own-tools.svg" alt="own-tools" width="156" height="38"/></a> | Personal arsenal of open-source security, recon, and automation tools (starting with **scope-radar** for HackerOne). | ![Node.js](https://img.shields.io/badge/Node.js-0d0620?style=flat-square&logo=nodedotjs&logoColor=c084fc) ![CLI](https://img.shields.io/badge/CLI-0d0620?style=flat-square&labelColor=0d0620&color=a855f7)<br>![Security](https://img.shields.io/badge/Recon-0d0620?style=flat-square&labelColor=0d0620&color=7c3aed) |
 | <a href="https://damnz-dev.github.io/"><img src="./assets/btn-repo-web.svg?v=3" alt="damnz-dev.github.io" width="156" height="38"/></a> | Bilingual (ES/EN) static CV in terminal style, strict CSP, zero JS frameworks; daily HTB sync via GitHub Actions. | ![HTML5](https://img.shields.io/badge/HTML5-0d0620?style=flat-square&logo=html5&logoColor=c084fc) ![CSS3](https://img.shields.io/badge/CSS3-0d0620?style=flat-square&logo=css&logoColor=a855f7)<br>![Actions](https://img.shields.io/badge/Actions-0d0620?style=flat-square&logo=githubactions&logoColor=e879f9) |
 
 <p align="center"><img src="./assets/divider.svg" width="900" alt=""/></p>
@@ -83,20 +84,6 @@ Self-taught operator. I analyze enterprise-style networks and forensic evidence 
     <img src="https://img.shields.io/badge/ARCHIVE-FULL_INDEX_&_TEMPLATE_INSIDE-0d0620?style=flat-square&labelColor=070312&color=7c3aed" alt="Full archive"/>
   </a>
 </p>
-
-<p align="center"><img src="./assets/divider.svg" width="900" alt=""/></p>
-
-### `$ ls ~/my-tools` · My Own Tools
-
-<p align="center">
-  <a href="https://github.com/damnz-dev/scope-radar">
-    <img src="./assets/tools.svg" width="900" alt="My Own Tools — 01 released"/>
-  </a>
-</p>
-
-| Tool&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | What it does | Stack | &nbsp;&nbsp;&nbsp;Status&nbsp;&nbsp;&nbsp; |
-|:-----|:-------------|:------|:------:|
-| <a href="https://github.com/damnz-dev/scope-radar"><img src="./assets/btn-tool-scope-radar.svg" alt="scope-radar" width="156" height="38"/></a> | Deterministic HackerOne scope &amp; bounty signal ranker across 5 security auditor profiles (Web, Mobile, IoT, Web3) with MAD scoring and CLI/Discord output. | ![Node.js](https://img.shields.io/badge/Node.js-0d0620?style=flat-square&logo=nodedotjs&logoColor=c084fc) ![CLI](https://img.shields.io/badge/CLI-0d0620?style=flat-square&labelColor=0d0620&color=7c3aed)<br>![HackerOne](https://img.shields.io/badge/HackerOne-0d0620?style=flat-square&logo=hackerone&logoColor=e879f9) ![MIT](https://img.shields.io/badge/MIT-0d0620?style=flat-square&labelColor=0d0620&color=4c1d95) | <a href="https://github.com/damnz-dev/scope-radar/actions/workflows/test.yml"><img src="https://github.com/damnz-dev/scope-radar/actions/workflows/test.yml/badge.svg" alt="CI"/></a><br><a href="https://github.com/damnz-dev/scope-radar"><img src="./assets/btn-open.svg" alt="Open scope-radar" width="86" height="20"/></a> |
 
 <p align="center"><img src="./assets/divider.svg" width="900" alt=""/></p>
 
